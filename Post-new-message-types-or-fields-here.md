@@ -1,4 +1,5 @@
-## Pong - real time game, with latency measuring
+## application specific
+### Pong - real time game, with latency measuring
 
 ```JSON
 {"PongMove":{"ball_x":400,"ball_y":250,"move_number":1,"vx":4.7022678911042926,"vy":-1.6996107437556365}}
