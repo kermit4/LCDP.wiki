@@ -1,1 +1,1 @@
-Welcome to the LCDP wiki!
+[Post new message types or fields on the wiki ](https://github.com/kermit4/LCDP/wiki/Post-new-message-types-or-fields-here)
