@@ -34,6 +34,9 @@ it back and forget it, as it is probably a timestamp.
 "id":"foo",
 "peers":[ "148.71.89.128:43344", "148.71.89.128:50352"] } }
 ```
+
+https://github.com/kermit4/LCDP/wiki/test-files-for-PleaseSendContent-and-Conent
+
 ## cryptography related
 ```JSON
 { "EncryptedMessages": {
@@ -89,6 +92,7 @@ known implementation will currently ignore these arriving from the network.
 {"AudioFrame":{ "sampleRate": 48000, "channels": 1, "format": "'f32' or 'opus' have been seen so far", "data": "some base64" }
 {"VideoFrame":{ "codec":"vp8", "keyframe": false, "seq": 123, "w": 640, "h": "480", "data": "base64.." }}
 ```
+
 
 ## implementations
 http://127.0.0.1:24255/latest/0xe13a614dff88de239a986bea20ca129c3dc77bb727fac18f2f092eed27cfb3fb/video.html
