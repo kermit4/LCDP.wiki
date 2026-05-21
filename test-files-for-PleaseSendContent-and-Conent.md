@@ -1,5 +1,5 @@
 
-## test files available (under both their SHA256 hash and name, though the Rust implementation expects it to be a SHA256)
+## test files available 
 ### misc
 - c3514bf0056180d09376462a7a1b4f213c1d6e8ea67fae5c25099c6fd3d8274b ubuntu-24.04.3-live-server-amd64.iso
 - c74833a55e525b1e99e1541509c566bb3e32bdb53bf27ea3347174364a57f47c ubuntu-24.04.3-wsl-amd64.wsl
