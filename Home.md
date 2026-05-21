@@ -79,7 +79,7 @@ known implementation will currently ignore these arriving from the network.
 # application specific
 ```JSON
 {"ChatMessage":{ "message":"hi", "length":12345} }
-{"GroupChatMessaage":{ "group_name":"main","text":"text","timestamp":timestamp}
+{"GroupChatMessaage":{ "group_name":"main","text":"text","timestamp":1779402521000}
 {"SawMessage":{ "hash": "sha256 hash of last received chat message that has been viewed (not just received, actual window focus)"
 {"YouShouldSeeThis":{ "id":"sha256", "length":12345 } }
 {"IJustSawThis":{ "id":"sha256" } }
@@ -89,6 +89,7 @@ known implementation will currently ignore these arriving from the network.
 {"AudioFrame":{ "sampleRate": 48000, "channels": 1, "format": "'f32' or 'opus' have been seen so far", "data": "some base64" }
 {"VideoFrame":{ "codec":"vp8", "keyframe": false, "seq": 123, "w": 640, "h": "480", "data": "base64.." }}
 ```
+
 ## implementations
 http://127.0.0.1:24255/latest/0xe13a614dff88de239a986bea20ca129c3dc77bb727fac18f2f092eed27cfb3fb/video.html
 http://127.0.0.1:24255/latest/0xe13a614dff88de239a986bea20ca129c3dc77bb727fac18f2f092eed27cfb3fb/chat.html
