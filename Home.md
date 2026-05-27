@@ -77,7 +77,7 @@ Ask the node to forward messages to a peer identified by ed25519 public key, enc
 The only
 known implementation will currently ignore these arriving from the network.
 ```JSON
-{"Forward":{"to_ed25519":"hex of destination public key","messages":[...]}}
+{"Forward":{"to_ed25519":"hex of destination public key","sign":false,"messages":[...]}}
 ```
 # application specific
 ```JSON
