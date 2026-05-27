@@ -48,7 +48,7 @@ https://github.com/kermit4/LCDP/wiki/test-files-for-PleaseSendContent-and-Conent
 "ed25519_eth_signed": "optionally, a eth wallet signed message of: my ed25519 public key is 12345678abcdef"
 } }
 {"Forwarded":{"src":"1,2.3.4:45678","from_ed25519":"only if verified","maybe_ed25519":"if not verified for this message, but from a source that claims to be this key" ,"messages":"a string that is this protocol"}}
-{"SignedMessage":{"ed25519":"hex of sender's public key","signature":"base64 ed25519 signature of payload","payload":"base64 of a JSON messages array (this protocol)"}}
+{"SignedMessage":{"ed25519":"hex of sender's public key","signature":"base64 ed25519 signature of payload","payload_json":"String of a JSON messages array (this protocol)"}}
 ```
 `SignedMessage` wraps any array of messages with an ed25519 signature so receivers can verify authorship.
 `Latest` (see
@@ -122,4 +122,4 @@ http://127.0.0.1:24255/latest/0xe13a614dff88de239a986bea20ca129c3dc77bb727fac18f
 ## no longer in use that I'm aware of (but you should not re-use them in any incompatible way)
  SignedPub GetPub OnePlusOneMemberships TransferStatus TheseArePeers SearchResult Search PromotedContent ListResult List
 LastViewed HereIsContent EmptyMessage ContentPeers ContentPeerSuggestions YouSouldSeeThis
-
+SignedMessage:payload
